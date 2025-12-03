@@ -1,0 +1,6 @@
+Verify that filtering by a non-existent category yields no results.
+Test adding maximum stock quantity of a product to the cart.
+Verify that decreasing quantity in modal below 1 is not possible.
+Test the 'Buy Now' button functionality in the product modal (assuming it triggers a direct checkout or similar action).
+Verify the behavior of the 'View' select (Grid/List) on product display.
+Test accessibility features like keyboard navigation for modals and popups.

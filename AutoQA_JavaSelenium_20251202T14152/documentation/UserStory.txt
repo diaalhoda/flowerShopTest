@@ -1,0 +1,1 @@
+As a user, I want to browse the flower shop, search for products, filter and sort them, view product details, add items to my cart, manage my cart, and complete a simulated checkout, so that I can easily find and purchase flowers.
